@@ -1,6 +1,6 @@
 # Cloud Computing & DevOps Portfolio
 
-A collection of practical cloud computing, infrastructure automation, CI/CD, containerisation, monitoring and DevOps engineering projects.
+A collection of 26 practical cloud computing, infrastructure automation, CI/CD, containerisation, monitoring and DevOps engineering projects.
 
 **Philip Ogbunugafor** · [GitHub](https://github.com/Ogbunugafor-Philip) · 26 projects
 
